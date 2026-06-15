@@ -1,0 +1,1 @@
+{"version":3,"file":"health.route.js","sourceRoot":"","sources":["../../src/routes/health.route.ts"],"names":[],"mappings":"AAEA,MAAM,CAAC,MAAM,WAAW,GAAuB,KAAK,EAAE,GAAG,EAAE,EAAE;IAC3D,GAAG,CAAC,GAAG,CAAC,SAAS,EAAE,KAAK,IAAI,EAAE,CAAC,CAAC;QAC9B,MAAM,EAAE,IAAI;QACZ,OAAO,EAAE,uBAAuB;KACjC,CAAC,CAAC,CAAC;AACN,CAAC,CAAC"}

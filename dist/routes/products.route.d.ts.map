@@ -1,0 +1,1 @@
+{"version":3,"file":"products.route.d.ts","sourceRoot":"","sources":["../../src/routes/products.route.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,kBAAkB,EAAE,MAAM,SAAS,CAAC;AAClD,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,gCAAgC,CAAC;AAErE,MAAM,WAAW,iBAAiB;IAChC,QAAQ,CAAC,cAAc,EAAE,cAAc,CAAC;CACzC;AAED,eAAO,MAAM,aAAa,GACxB,MAAM,iBAAiB,KACtB,kBAgBF,CAAC"}
